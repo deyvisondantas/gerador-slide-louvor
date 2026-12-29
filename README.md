@@ -2,6 +2,7 @@
 
 Um aplicativo web simples, moderno e eficiente para transformar textos de louvores em apresentações de slides prontas para projeção em cultos e eventos.
 
+ Acesse https://deyvisondantas.github.io/gerador-slide-louvor/ 
 
 ## 🚀 Funcionalidades
 
